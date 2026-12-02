@@ -1,0 +1,14 @@
+.blocklens-scanbox { background: #fff; border: 1px solid #c3c4c7; padding: 12px 16px; margin: 16px 0; max-width: 960px; }
+.blocklens-progress { margin-top: 10px; display: flex; align-items: center; gap: 10px; }
+.blocklens-scanbox .button[hidden] { display: none; }
+.blocklens-progress[hidden] { display: none; }
+.blocklens-progress progress { width: 280px; max-width: 100%; }
+.blocklens-filters { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin: 12px 0; }
+.blocklens-table { max-width: 1200px; }
+.blocklens-table .num { text-align: right; width: 90px; }
+.blocklens-table code { font-size: 12px; }
+.blocklens-ok { color: #00701a; }
+.blocklens-missing { color: #b32d2e; font-weight: 600; cursor: help; }
+.blocklens-id { color: #646970; }
+.blocklens-sorted { font-weight: 700; text-decoration: underline; }
+.blocklens-stats { color: #50575e; }
